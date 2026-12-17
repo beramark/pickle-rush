@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pickle Rush — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #07192b;
+      --card: #0b233a;
+      --ink: #f4f8fc;
+      --muted: #b7ccdf;
+      --lime: #d0fa41;
+      --aqua: #58f2d5;
+      --border: rgba(255, 255, 255, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #103759 0%, var(--bg) 60%);
+      color: var(--ink);
+      line-height: 1.6;
+      padding: 28px 18px 56px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px;
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.35);
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 20px;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+    a { color: var(--aqua); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 2rem;
+      letter-spacing: 0.01em;
+      color: var(--lime);
+    }
+    .updated {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 1.15rem;
+      color: #ffffff;
+    }
+    p, li { color: var(--muted); }
+    ul { padding-left: 20px; margin: 8px 0 14px; }
+    strong { color: var(--ink); }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="index.html">Pickle Rush</a>
+      <span>•</span>
+      <a href="support.html">Support</a>
+      <span>•</span>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>
+    </nav>
+
+    <h1>Privacy Policy</h1>
+    <p class="updated">Effective Date: December 16, 2026</p>
+
+    <p>
+      <strong>Pickle Rush</strong> is built to be played offline without user accounts, advertisements, or third-party tracking.
+      We do not collect, sell, rent, or share any personal data.
+    </p>
+
+    <h2>1. Data Not Collected</h2>
+    <ul>
+      <li>Pickle Rush contains <strong>no third-party analytics SDKs, advertising SDKs, or telemetry services</strong>.</li>
+      <li>No name, email address, location data, device identifier, or usage profile is transmitted to our servers—we do not operate player-tracking servers.</li>
+    </ul>
+
+    <h2>2. On-Device Storage</h2>
+    <p>
+      Game settings (hero selection, court venue, camera angle, control options, audio/haptic preferences), unfinished match snapshots, skill rating, win streaks, and free daily match counters are saved strictly on your device using Apple’s <code>UserDefaults</code>. Deleting the app removes this local data.
+    </p>
+
+    <h2>3. Motion Sensors (Tilt Aiming)</h2>
+    <p>
+      Pickle Rush uses iPhone motion sensors (Core Motion) exclusively in memory while you are playing or calibrating shot aim so you can steer shots with natural tilt. Motion readings are never written to disk, logged, or transmitted off your device.
+    </p>
+
+    <h2>4. In-App Purchases &amp; Subscriptions</h2>
+    <p>
+      Optional <strong>Club Pass Monthly</strong> subscriptions and <strong>Club Pass Lifetime</strong> purchases are processed directly by Apple through the App Store (StoreKit 2). We never see or store your payment details, billing address, or Apple Account credentials.
+    </p>
+
+    <h2>5. Contact</h2>
+    <p>
+      If you have privacy questions, please reach out via our <a href="https://github.com/beramark/pickle-rush/issues">GitHub Support Tracker</a>.
+    </p>
+  </main>
+</body>
+</html>
